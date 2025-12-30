@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Weather Forecast</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-lg">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">DEV</a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="#">Home</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#">NEWS</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">ABOUT</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container">
+      <div class="hero-card mt-4">
+        <div class="hero-overlay">
+          <h3>Karachi</h3>
+          <p>Pakistan</p>
+
+          <h1 class="temp">26°</h1>
+
+          <div class="weather-status">
+            <span>🌙</span>
+            <p>Clear Sky</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-5">
+        <span class="fw-bold me-3">Today</span>
+        <span class="text-info">Week</span>
+      </div>
+
+      <div class="row mt-3 g-3">
+        <!-- CARD -->
+        <div class="col-md-3 col-sm-6">
+          <div class="forecast-card">
+            <p class="small fw-bold">Saturday 27 2025, 9 am</p>
+            <p class="text-muted small">Raining</p>
+            <p>🌡 32</p>
+            <p>💧 76</p>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="forecast-card">
+            <p class="small fw-bold">Saturday 27 2025, 12 pm</p>
+            <p class="text-muted small">Cloudy</p>
+            <p>🌡 30</p>
+            <p>💧 70</p>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="forecast-card">
+            <p class="small fw-bold">Saturday 27 2025, 3 pm</p>
+            <p class="text-muted small">Sunny</p>
+            <p>🌡 33</p>
+            <p>💧 65</p>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="forecast-card">
+            <p class="small fw-bold">Saturday 27 2025, 6 pm</p>
+            <p class="text-muted small">Clear</p>
+            <p>🌡 29</p>
+            <p>💧 60</p>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="forecast-card">
+            <p class="small fw-bold">Sunday 28 2025</p>
+            <p class="text-muted small">Sunny</p>
+            <p>🌡 34</p>
+            <p>💧 58</p>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="forecast-card">
+            <p class="small fw-bold">Monday 29 2025</p>
+            <p class="text-muted small">Cloudy</p>
+            <p>🌡 31</p>
+            <p>💧 72</p>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="forecast-card">
+            <p class="small fw-bold">Tuesday 30 2025</p>
+            <p class="text-muted small">Rain</p>
+            <p>🌡 28</p>
+            <p>💧 80</p>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="forecast-card">
+            <p class="small fw-bold">Wednesday 31 2025</p>
+            <p class="text-muted small">Clear</p>
+            <p>🌡 27</p>
+            <p>💧 55</p>
+          </div>
+        </div>
+      </div>
+
+      <h6 class="mt-5 fw-bold">Today Highlight</h6>
+
+      <div class="d-flex gap-3 mt-3">
+        <div class="highlight-card">
+          <p class="small mb-1">Max / Min</p>
+          <p>⬆ 28 &nbsp;&nbsp; ⬇ 24</p>
+        </div>
+
+        <div class="highlight-card">
+          <p class="small mb-1">Humidity</p>
+          <p>💧 76%</p>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
